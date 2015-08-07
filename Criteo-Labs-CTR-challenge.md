@@ -1,4 +1,4 @@
-Lab 4 in cs190x was about CTR (click through rate). Here were going to try to explain what the Spark and Python code is doing exactly, and why.
+Here were going to try to explain what the Spark and Python code is doing exactly, and why.
 
 This may start a little out-of-order, but feel free to do some house-cleaning and better organize the contents ye WikiMeistros!
 
