@@ -1,1 +1,3 @@
 ![sparkaggle logo](https://github.com/GitOutATown/Sparkaggle_1/blob/master/wiki_images/Sparkaggle_4b_biggest.png)Welcome to the Sparkaggle wiki!
+
+We are a bunch of people who took the _Scalable Machine Learning with Apache Spark_ edX MOOC and decided to try working on a Kaggle project together. It's pretty loosely organized, but we've picked our first project and we're going to also attempt a wiki to expand our understanding of Spark and the things we've learned in the class. Click on our first project page to see what we've come up with so far.
